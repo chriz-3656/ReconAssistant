@@ -1,0 +1,12 @@
+{
+  "groq_api_key": "",
+  "scrapling_config": {
+    "concurrent_requests": 5,
+    "robots_txt_obey": true,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "recon_settings": {
+    "default_depth": 2,
+    "max_links_per_page": 50
+  }
+}

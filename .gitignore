@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environments
+venv/
+
+# Env files
+.env
+
+# Reports
+recon_report_*.json

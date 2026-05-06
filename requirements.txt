@@ -1,0 +1,5 @@
+scrapling[all]
+groq
+rich
+pydantic
+python-dotenv

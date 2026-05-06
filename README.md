@@ -1,52 +1,77 @@
-# NEURO-RECON: AI Shadow Suite
+# ▐ ▄ ▄▄▄ .▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄ .▄▄·       ▐ ▄ 
+#•█▌▐█▀▄.▀·•██  ▀▄ █·▀▄ █·▀▄.▀·▐█ ▌▪     •█▌▐█
+#▐█▐▐▌▐▀▀▪▄ ▐█.▪▐▀▀▄ ▐▀▀▄ ▐▀▀▪▄██ ▄▄     ▐█▐▐▌
+#██▐█▌▐█▄▄▌ ▐█▌·▐█•█▌▐█•█▌▐█▄▄▌▐███▌     ██▐█▌
+#▀▀ █▪ ▀▀▀  ▀▀▀ .▀  ▀.▀  ▀ ▀▀▀ ·▀▀▀      ▀▀ █▪
+#       >> NEURO-RECON: AI SHADOW SUITE <<
 
-A modular web reconnaissance tool built on top of [Scrapling](https://github.com/D4Vinci/Scrapling) and powered by [Groq AI](https://groq.com/).
+Developed by **chriz3656** | Powered by [Scrapling](https://github.com/D4Vinci/Scrapling) and [Groq AI](https://groq.com/)
 
-## Features
+**NEURO-RECON** is an advanced, AI-driven reconnaissance orchestrator designed for elite bug bounty hunters and security researchers. It combines high-performance asynchronous crawling with Llama-3-powered intelligence to map attack surfaces and prioritize vulnerabilities in seconds.
 
-- **Recursive Link Discovery**: Automatically crawl the target domain to a specified depth.
-- **JS Endpoint Extraction**: Parse JavaScript files for hidden endpoints and relative paths.
-- **Pattern Matching**: Extract emails, URL parameters, and sensitive keywords (API keys, secrets, etc.).
-- **AI Vulnerability Analysis**: Use Groq's LLMs (like Llama 3) to prioritize findings into High, Medium, and Low priorities.
-- **Colorized Reports**: Clean, colorized terminal output and structured JSON reports.
+## 🚀 Key Features
 
-## Installation
+### 🧠 Neural Interface
+- **Neural Chat**: Interrogate your harvested data in real-time. Ask the Shadow AI about specific endpoints, suspicious JS files, or potential attack vectors.
+- **Autonomous Strategy**: Automatically generates a professional Red Team strategy tailored to the specific target's architecture.
 
-1. Clone this repository (if you haven't already).
-2. Install the required dependencies:
+### 🕸️ Deep Infiltration
+- **Recursive Neural Crawl**: High-speed asynchronous discovery of links and assets.
+- **Deep Form Extraction**: Captures all HTML forms, input fields, methods, and actions to detect XSS/CSRF vectors.
+- **JS Endpoint Analysis**: Deep-parses JavaScript files to reveal hidden API routes and relative paths.
+- **API Hinting**: Detects internal API patterns (/api/v1/, /graphql, etc.) hidden in code.
 
+### 💎 Shadow Reporting
+- **Vulnerability Prioritization**: Finds are ranked (High, Medium, Low) using Groq's LLMs.
+- **Neural Harvest Summary**: Instant terminal dashboard of all discovered assets.
+- **JSON Archive**: Structured reports for easy integration with other tools.
+
+## 🛠️ Installation
+
+1. **Clone the Suite**:
 ```bash
-pip install scrapling groq rich pydantic python-dotenv
+git clone https://github.com/chriz-3656/ReconAssistant.git
+cd ReconAssistant
 ```
 
-3. (Optional) Set your Groq API key in a `.env` file:
+2. **Setup Environment**:
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
 
+3. **Configure Neural Link (Optional)**:
+Add your Groq API key to a `.env` file for AI features:
 ```text
-GROQ_API_KEY=your_key_here
+GROQ_API_KEY=gsk_your_key_here
 ```
 
-## Usage
+## 🎮 Usage
 
-Run the assistant via the CLI:
-
+Launch the **Neural Interface**:
 ```bash
-python recon_ai/cli.py https://example.com --depth 2 --concurrent 5
+./launch.sh
 ```
 
-### Options
+Or use the CLI directly:
+```bash
+python cli.py https://example.com --depth 2 --concurrent 5
+```
 
-- `target`: The URL to start the reconnaissance from.
-- `--depth`: How many levels deep to follow links (default: 2).
-- `--concurrent`: Number of concurrent requests (default: 5).
-- `--api-key`: Your Groq API key (overrides environment variable).
+## 📂 Project Architecture
 
-## Architecture
+- **`recon.py`**: The main Neural Interface (Orchestrator).
+- **`main.py`**: The core logic controller and AI strategy engine.
+- **`core/`**: Scrapling-powered async spider and link crawler.
+- **`extractors/`**: Specialized engines for forms, JS, and regex patterns.
+- **`analysis/`**: Groq AI integration for chat and prioritization.
+- **`output/`**: Rich terminal formatting and report generation.
 
-- `core/`: Scrapling Spider implementation and crawler wrapper.
-- `extractors/`: Regex-based logic for finding endpoints and patterns.
-- `analysis/`: AI integration for data prioritization.
-- `output/`: Report generation and formatting.
+## 🏷️ GitHub Topics (Recommended)
+`bug-bounty`, `reconnaissance`, `ai-security`, `web-scraping`, `vulnerability-detection`, `python`, `penetration-testing`, `red-team`, `groq-api`, `scrapling`
 
-## Disclaimer
+---
 
-This tool is for educational and authorized security testing purposes only. Never use it on targets you do not have permission to test.
+### ⚠️ Disclaimer
+This tool is for educational and authorized security testing purposes only. The developer (**chriz3656**) is not responsible for any misuse or illegal activities performed with this suite.

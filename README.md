@@ -7,6 +7,10 @@
 
 Developed by **chriz3656** | Powered by [Scrapling](https://github.com/D4Vinci/Scrapling) and [Groq AI](https://groq.com/)
 
+<p align="center">
+  <img src="assets/tool.png" alt="NEURO-RECON Interface" width="800">
+</p>
+
 **NEURO-RECON** is an advanced, AI-driven reconnaissance orchestrator designed for elite bug bounty hunters and security researchers. It combines high-performance asynchronous crawling with Llama-3-powered intelligence to map attack surfaces and prioritize vulnerabilities in seconds.
 
 ## 🚀 Key Features
@@ -68,7 +72,7 @@ python cli.py https://example.com --depth 2 --concurrent 5
 - **`analysis/`**: Groq AI integration for chat and prioritization.
 - **`output/`**: Rich terminal formatting and report generation.
 
-## 🏷️ GitHub Topics (Recommended)
+## 🏷️ GitHub Topics
 `bug-bounty`, `reconnaissance`, `ai-security`, `web-scraping`, `vulnerability-detection`, `python`, `penetration-testing`, `red-team`, `groq-api`, `scrapling`
 
 ---
